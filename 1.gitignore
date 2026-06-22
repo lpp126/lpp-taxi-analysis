@@ -1,0 +1,13 @@
+# 数据集文件（太大，不上传）
+train.csv
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Jupyter Notebook 检查点
+.ipynb_checkpoints/
+
+# 虚拟环境
+venv/
+env/
